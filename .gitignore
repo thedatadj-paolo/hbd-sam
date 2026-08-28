@@ -1,0 +1,22 @@
+.DS_Store
+
+# Raw greeting/video footage — not part of the site, too large to commit
+/videos/
+/greetings/
+
+# HEIC originals — superseded by the converted .jpg files actually used on the site
+*.heic
+*.HEIC
+photos/family/Sam & Paolo photoshoot
+photos/family/Sam photoshoot white
+photos/ust_college/Sam Artwork
+
+# Stray video/animation/doc files mixed into photos/ — not photos, not used on the site
+photos/**/*.mov
+photos/**/*.MOV
+photos/**/*.mp4
+photos/**/*.MP4
+photos/**/*.gif
+photos/**/*.GIF
+photos/**/*.pdf
+photos/**/*.PDF

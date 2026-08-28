@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Sam!</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Caveat:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="hero" id="hero">
+  <div class="hero-video-wrap">
+    <iframe
+      class="hero-video"
+      src="https://www.youtube.com/embed/yUmKl4xW2gg"
+      title="Happy Birthday Sam"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+  </div>
+  <div class="hero-text">
+    <h1>Happy Birthday, Sam!</h1>
+    <p class="scroll-cue">scroll for the photo album ↓</p>
+  </div>
+</section>
+
+<section class="photo-section" id="photos">
+  <div class="intro">
+    <p class="intro-kicker">a little scrapbook</p>
+    <h2>A Trip Down Memory Lane</h2>
+    <p class="intro-sub">568 photos, one wonderful person. Keep scrolling.</p>
+  </div>
+  <div id="chapters"></div>
+</section>
+
+<footer class="finale">
+  <p class="finale-kicker">the end (for now)</p>
+  <h2>Happy Birthday, Sam</h2>
+  <p>Here's to another year of chaos, love, and everything in between.</p>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+  <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous">&#8249;</button>
+  <img class="lightbox-img" id="lightbox-img" src="" alt="">
+  <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next">&#8250;</button>
+</div>
+
+<script src="photos-manifest.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
